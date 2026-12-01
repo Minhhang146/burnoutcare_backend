@@ -1,0 +1,16 @@
+@relation BurnoutCare_206
+
+@attribute Ap_luc numeric
+@attribute Gio_ngu numeric
+@attribute Gio_hoc_ngoai numeric
+@attribute Gio_giai_tri numeric
+@attribute The_duc numeric
+@attribute NN1_Thi_cu numeric
+@attribute NN2_Lich_hoc numeric
+@attribute NN3_Ap_luc_GD numeric
+@attribute NN4_Bai_tap numeric
+@attribute NN5_Xao_nhang numeric
+@attribute NN6_Viec_GD numeric
+@attribute Nguy_co {Thap,Trung_binh,Cao}
+
+@data
